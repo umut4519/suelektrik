@@ -89,9 +89,11 @@ footer .big{font-size:24px;font-weight:800;color:var(--gold);text-decoration:non
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}footer .cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){body{font-size:17px;padding-bottom:84px}.grid{grid-template-columns:minmax(0,1fr)}.nav .call{display:none}.hero .ctas .btn{flex:1}.fab{display:none}
 .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--navy);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}.mbar .btn{padding:0 10px;font-size:18px}}
-#ust,#hizmetler,#bolgeler,#sss,#iletisim{scroll-margin-top:80px}
+#ust,#hizmetler,#isler,#bolgeler,#sss,#iletisim{scroll-margin-top:80px}
 .dlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}.dlinks a{background:#fff;border:2px solid var(--line);border-radius:99px;padding:8px 18px;font-weight:700;text-decoration:none}.dlinks a:hover{border-color:var(--navy)}
 .rv{max-width:640px;margin:28px auto 0;background:var(--soft);border:2px solid var(--line);border-radius:16px;padding:32px 24px;text-align:center}.rv-stars{font-size:44px;letter-spacing:6px;color:var(--yel);line-height:1}.rv-t{font-size:22px;font-weight:800;margin:12px 0 4px}.rv p{color:var(--mute)}.rv .rv-t{color:var(--ink)}.rvb{background:#1a73e8;color:#fff}.rvb:hover{background:#1765cc}.rvo{background:#fff;border:2px solid var(--line);color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}.gal figure{margin:0;background:#fff;border:2px solid var(--line);border-radius:14px;overflow:hidden}.gal img,.gal video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#111}.gal figcaption{padding:10px 14px;font-weight:700;font-size:16px}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gal figcaption{font-size:14px;padding:8px 10px}}
 </style>
 </head>
 <body>
@@ -125,6 +127,22 @@ footer .big{font-size:24px;font-weight:800;color:var(--gold);text-decoration:non
 <a class="card" href="tel:+905053202837"><h3>Korniş Montajı</h3><p>Perde için korniş mi lazım? Korniş, rustik ve stor perde montajını düzgün ve sağlam şekilde yapalım.</p><em>Hemen ara →</em></a>
 <a class="card" href="tel:+905053202837"><h3>Duşakabin Satış ve Montaj</h3><p>Duşakabin mi lazım? Banyonuza uygun duşakabini getirelim, su sızdırmayacak şekilde sağlam ve temiz montajını yapalım.</p><em>Hemen ara →</em></a>
 </div>
+</div></section>
+
+<section class="band soft" id="isler"><div class="wrap">
+<h2>Yaptığımız İşler</h2>
+<p class="lead">Gizli LED, spot ve avize montajı işlerimizden örnekler. Sizin evinize de yapalım, arayın.</p>
+<div class="gal">
+<figure><video src="/video-koridor-led.mp4" poster="/video-koridor-led.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Koridor asma tavan gizli LED ve spot montajı"></video><figcaption>Koridor gizli LED ve spot</figcaption></figure>
+<figure><video src="/video-led-renkli.mp4" poster="/video-led-renkli.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Renkli RGB LED şerit ve spot aydınlatma"></video><figcaption>Renkli LED şerit ve spot</figcaption></figure>
+<figure><img src="/is-led-tavan.jpg" alt="Asma tavan RGB LED şerit ve spot montajı" loading="lazy" width="600" height="1333"><figcaption>Asma tavan LED montajı</figcaption></figure>
+<figure><video src="/video-spot-1.mp4" poster="/video-spot-1.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Mutfak ve salon spot aydınlatma montajı"></video><figcaption>Spot aydınlatma montajı</figcaption></figure>
+<figure><img src="/is-avize-1.jpg" alt="Altın renkli modern avize montajı" loading="lazy" width="540" height="1200"><figcaption>Avize montajı</figcaption></figure>
+<figure><img src="/is-avize-2.jpg" alt="Salon avize montajı İstanbul" loading="lazy" width="540" height="1200"><figcaption>Salon avizesi</figcaption></figure>
+<figure><img src="/is-avize-3.jpg" alt="Kafes model sarkıt avize montajı" loading="lazy" width="540" height="1200"><figcaption>Sarkıt avize</figcaption></figure>
+<figure><img src="/is-avize-4.jpg" alt="Yemek masası üstü sarkıt avize montajı" loading="lazy" width="540" height="1200"><figcaption>Masa üstü avize</figcaption></figure>
+</div>
+<div class="ctas center" style="margin-top:28px"><a class="btn call" href="tel:+905053202837">Benzer İş İçin Arayın</a><a class="btn wa" href="https://wa.me/905053202837">WhatsApp</a></div>
 </div></section>
 
 <section class="band urgent"><div class="wrap">
