@@ -92,12 +92,22 @@ footer .big{font-size:24px;font-weight:800;color:var(--gold);text-decoration:non
 #ust,#hizmetler,#isler,#bolgeler,#sss,#iletisim{scroll-margin-top:80px}
 .dlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}.dlinks a{background:#fff;border:2px solid var(--line);border-radius:99px;padding:8px 18px;font-weight:700;text-decoration:none}.dlinks a:hover{border-color:var(--navy)}
 .rv{max-width:640px;margin:28px auto 0;background:var(--soft);border:2px solid var(--line);border-radius:16px;padding:32px 24px;text-align:center}.rv-stars{font-size:44px;letter-spacing:6px;color:var(--yel);line-height:1}.rv-t{font-size:22px;font-weight:800;margin:12px 0 4px}.rv p{color:var(--mute)}.rv .rv-t{color:var(--ink)}.rvb{background:#1a73e8;color:#fff}.rvb:hover{background:#1765cc}.rvo{background:#fff;border:2px solid var(--line);color:var(--ink)}
-.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}.gal figure{margin:0;background:#fff;border:2px solid var(--line);border-radius:14px;overflow:hidden}.gal img,.gal video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#111}.gal figcaption{padding:10px 14px;font-weight:700;font-size:16px}
-@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gal figcaption{font-size:14px;padding:8px 10px}}
+.galw{position:relative;margin-top:28px}.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 14px;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}.gal figure{flex:0 0 auto;width:min(68vw,270px);margin:0;scroll-snap-align:center;background:#111;border-radius:18px;overflow:hidden;position:relative}.gal img,.gal video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#111}.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;color:#fff;font-weight:700;font-size:16px;background:linear-gradient(transparent,rgba(0,0,0,.75))}.galb{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:var(--yel);color:#111;font-size:26px;font-weight:800;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.25);z-index:2}.galb.p{left:-8px}.galb.n{right:-8px}.galh{text-align:center;color:var(--mute);font-size:15px;margin:4px 0 0}
+@media(max-width:600px){.galb{display:none}}
 .rvs{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}.rvtrack{display:flex;gap:16px;width:max-content;animation:rvkay 45s linear infinite}.rvs:hover .rvtrack{animation-play-state:paused}@keyframes rvkay{to{transform:translateX(calc(-50% - 8px))}}.rvc{width:300px;flex:none;margin:0;background:#fff;border:2px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column}.rvc-s{color:var(--yel);font-size:22px;letter-spacing:3px}.rvc blockquote{margin:8px 0 12px;font-size:17px;line-height:1.5;flex:1}.rvc figcaption{font-weight:800}.rvc figcaption span{display:block;font-weight:400;font-size:14px;color:var(--mute)}
 @media(max-width:600px){.rvc{width:260px}.rvtrack{animation-duration:35s}}
 @media(prefers-reduced-motion:reduce){.rvtrack{animation:none}.rvs{overflow-x:auto}}
 </style>
+<!-- Google tag (Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18365252261"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18365252261');
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('tel:')===0){gtag('event','conversion',{send_to:'AW-18365252261/cA6cCJXjzNAdEKWFnrVE',value:1.0,currency:'TRY'});}
+else if(h.indexOf('wa.me')>-1||h.indexOf('whatsapp')>-1){gtag('event','conversion',{send_to:'AW-18365252261/l6C6CJjjzNAdEKWFnrVE',value:1.0,currency:'TRY'});}
+},true);
+</script>
 </head>
 <body>
 <header><nav class="nav">
@@ -135,7 +145,7 @@ footer .big{font-size:24px;font-weight:800;color:var(--gold);text-decoration:non
 <section class="band soft" id="isler"><div class="wrap">
 <h2>Yaptığımız İşler</h2>
 <p class="lead">Gizli LED, spot ve avize montajı işlerimizden örnekler. Sizin evinize de yapalım, arayın.</p>
-<div class="gal">
+<div class="galw"><button class="galb p" type="button" aria-label="Önceki">‹</button><div class="gal" id="gal">
 <figure><video src="/video-koridor-led.mp4" poster="/video-koridor-led.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Koridor asma tavan gizli LED ve spot montajı"></video><figcaption>Koridor gizli LED ve spot</figcaption></figure>
 <figure><video src="/video-led-renkli.mp4" poster="/video-led-renkli.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Renkli RGB LED şerit ve spot aydınlatma"></video><figcaption>Renkli LED şerit ve spot</figcaption></figure>
 <figure><img src="/is-led-tavan.jpg" alt="Asma tavan RGB LED şerit ve spot montajı" loading="lazy" width="600" height="1333"><figcaption>Asma tavan LED montajı</figcaption></figure>
@@ -144,7 +154,8 @@ footer .big{font-size:24px;font-weight:800;color:var(--gold);text-decoration:non
 <figure><img src="/is-avize-2.jpg" alt="Salon avize montajı İstanbul" loading="lazy" width="540" height="1200"><figcaption>Salon avizesi</figcaption></figure>
 <figure><img src="/is-avize-3.jpg" alt="Kafes model sarkıt avize montajı" loading="lazy" width="540" height="1200"><figcaption>Sarkıt avize</figcaption></figure>
 <figure><img src="/is-avize-4.jpg" alt="Yemek masası üstü sarkıt avize montajı" loading="lazy" width="540" height="1200"><figcaption>Masa üstü avize</figcaption></figure>
-</div>
+</div><button class="galb n" type="button" aria-label="Sonraki">›</button></div>
+<p class="galh">Kaydırarak tüm işleri görün →</p>
 <div class="ctas center" style="margin-top:28px"><a class="btn call" href="tel:+905053202837">Benzer İş İçin Arayın</a><a class="btn wa" href="https://wa.me/905053202837">WhatsApp</a></div>
 </div></section>
 
@@ -212,5 +223,6 @@ footer .big{font-size:24px;font-weight:800;color:var(--gold);text-decoration:non
 
 <a class="btn wa fab" href="https://wa.me/905053202837" aria-label="WhatsApp ile yazın"></a>
 <div class="mbar"><a class="btn call" href="tel:+905053202837">Ara</a><a class="btn wa" href="https://wa.me/905053202837">WhatsApp</a></div>
+<script>(function(){var g=document.getElementById('gal');if(!g)return;var s=function(d){g.scrollBy({left:d*(g.querySelector('figure').offsetWidth+14),behavior:'smooth'})};var p=document.querySelector('.galb.p'),n=document.querySelector('.galb.n');p&&p.addEventListener('click',function(){s(-1)});n&&n.addEventListener('click',function(){s(1)});})();</script>
 </body>
 </html>
